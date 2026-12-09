@@ -2,11 +2,11 @@
 
 import PackageDescription
 
-let sdkVersion = "9.15.0"
+let sdkVersion = "10.0.0"
 let baseUrl = "https://adsdk.bing.net/mobile/ios/releases"
 
 let vungleAdapterChecksum = """
-490cd8f19d93049f16be76fa1a7c96fb8a449d3d94c2e6a11f316f10e495d962
+0f05143cb46d393cffe712baf8e1a41e6bbd997b95ece4726eef732bac0b0272
 """
 
 let package = Package(
